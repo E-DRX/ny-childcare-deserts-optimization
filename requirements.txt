@@ -1,0 +1,10 @@
+pandas
+numpy
+gurobipy==12.0.0
+plotly
+matplotlib
+seaborn
+tqdm
+openpyxl
+jupyter
+

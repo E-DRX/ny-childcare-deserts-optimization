@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+outputs/tables/*.csv
+outputs/tables/*.json
+outputs/figures/*.html
+outputs/figures/*.png
+*.ilp
+*.lp
+*.log
+
+# Local env / secrets
+.env
+gurobi.lic
+
+# Data and bulky local artifacts
+data/
+docs/original_notebooks/
